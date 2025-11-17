@@ -1,1 +1,0 @@
-# Terraform_infra_module
